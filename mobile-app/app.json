@@ -1,0 +1,64 @@
+{
+  "expo": {
+    "name": "TruckBox",
+    "slug": "truckbox",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "TruckBox uses the camera to scan the pairing QR code shown in the TruckBox PC app."
+      }
+    },
+    "android": {
+      "package": "com.burzt.truckbox",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#12161C",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.CAMERA"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "20d7ebeb-bd42-4aff-9535-347210b57aaf"
+      }
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "TruckBox uses the camera to scan the pairing QR code shown in the TruckBox PC app."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "TruckBox uses your photos to let you pick custom icons for your buttons.",
+          "cameraPermission": "TruckBox uses the camera to let you take a photo to use as a button icon.",
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ],
+      "expo-sharing",
+      "expo-asset"
+    ]
+  }
+}

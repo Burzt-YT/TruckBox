@@ -1,0 +1,31 @@
+Folder PATH listing
+Volume serial number is 0000003D 7E57:46CB
+C:.
+    0.png
+    0_kmh.png
+    10.png
+    10_kmh.png
+    20.png
+    20_kmh.png
+    30.png
+    30_kmh.png
+    40.png
+    40_kmh.png
+    48.png
+    48_kmh.png
+    50.png
+    50_kmh.png
+    60.png
+    60_kmh.png
+    70.png
+    70_kmh.png
+    80.png
+    80_kmh.png
+    90.png
+    90_kmh.png
+    97.png
+    97_kmh.png
+    output.txt
+    
+No subfolders exist 
+

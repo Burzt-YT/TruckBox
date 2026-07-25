@@ -1,0 +1,1 @@
+paste truckbox_plugin.dll into the plugins folder where your ets2/ats is installed, example: C:\Program Files (x86)\Steam\steamapps\common\Euro Truck Simulator 2\bin\win_x64\plugins
